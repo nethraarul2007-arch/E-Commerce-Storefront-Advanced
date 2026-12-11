@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopEasy - E-Commerce Storefront (Advanced)
 
 A responsive online store built with React and the free [Fake Store API](https://fakestoreapi.com).
@@ -39,3 +40,7 @@ Vercel or Netlify: build command `npm run build`, output folder `dist`. `vercel.
 
 ## AI usage note
 AI was used for <describe: e.g. planning, debugging, explanations>. I reviewed and understand every component in this project.
+=======
+# E-Commerce-Storefront-Advanced
+An advanced E-Commerce Storefront is a web-based shopping platform designed to provide users with a smooth and interactive online shopping experience. It allows customers to explore products, view product details, add items to their shopping cart, and manage their shopping activities through a user-friendly interface.
+>>>>>>> 750d4d4820f830bac5fa6dabaefec96026dd4b2d
